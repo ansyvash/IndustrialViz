@@ -1,0 +1,24 @@
+1
+00:00:00,000 --> 00:00:03,458
+A truck delivers 30 m³ of timber.
+The invoice prices it all at 3,800 UAH/m³.
+
+2
+00:00:03,458 --> 00:00:07,208
+Inspection downgrades 10% by volume.
+That is 3 m³ at 3,200 UAH/m³.
+
+3
+00:00:07,208 --> 00:00:11,667
+The rail crane transfers a log.
+3 m³ × 600 UAH/m³ = 1,800 UAH per load.
+
+4
+00:00:11,667 --> 00:00:15,667
+The conveyor takes the log onward.
+At 600 m³/month, the difference is 36,000 UAH.
+
+5
+00:00:15,667 --> 00:00:21,000
+At the same prices, grade mix and volume,
+the annual difference would be 432,000 UAH.

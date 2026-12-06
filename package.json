@@ -1,0 +1,23 @@
+{
+  "name": "industrialviz",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Frame-driven industrial process animations with a worked timber grading example",
+  "license": "MIT",
+  "type": "module",
+  "engines": {"node": ">=22"},
+  "scripts": {
+    "start": "remotion studio src/index.jsx",
+    "render": "remotion render src/index.jsx HORS-Timber renders/hors-timber.mp4 --concurrency=2 --gl=angle",
+    "still": "remotion still src/index.jsx HORS-Timber renders/hors-timber.png --frame=420 --gl=angle",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@fontsource/roboto-condensed": "5.2.8",
+    "@remotion/cli": "4.0.414",
+    "react": "19.1.1",
+    "react-dom": "19.1.1",
+    "remotion": "4.0.414",
+    "three": "0.180.0"
+  }
+}

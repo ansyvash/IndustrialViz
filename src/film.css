@@ -1,0 +1,37 @@
+.sheet {
+  background: #f5f2e9; color: #163936;
+  font-family: Arial, sans-serif;
+}
+header, footer, .eyebrow, .resultLabel, .prices, .sequence { display: flex; align-items: center; }
+header { height: 103px; margin: 0 40px; border-bottom: 2px solid #264640; gap: 14px; }
+header strong { font: 700 44px 'Roboto Condensed', sans-serif; letter-spacing: -2px; }
+.slash { color: #ce5026; margin-left: 11px; }
+header > span { font-size: 25px; font-weight: 600; letter-spacing: -1px; }
+main { margin: 32px 40px 0; height: 179px; }
+.eyebrow, .drawingLabel { font-size: 15px; font-weight: 700; letter-spacing: 2px; color: #4f6960; }
+.eyebrow { gap: 12px; }
+.eyebrow b { color: #943917; }
+.eyebrow i { height: 1px; width: 29px; background: #84958d; }
+h1 { font: 700 64px/1.06 'Roboto Condensed', sans-serif; letter-spacing: -2px; margin: 15px 0 10px; }
+.caption { font-size: 23px; line-height: 1.25; margin: 0; }
+.drawing { position: relative; background-color: #e3e9df; border-block: 1px solid #b8c5b9;
+  background-image: linear-gradient(#d6dfd4 1px, transparent 1px), linear-gradient(90deg,#d6dfd4 1px,transparent 1px); background-size: 30px 30px; }
+.drawingLabel { position: absolute; top: 19px; left: 40px; font-size: 13px; }
+.sequence { margin: -5px 40px 20px; gap: 8px; align-items: start; }
+.sequence > div { flex: 1; font: 700 17px 'Roboto Condensed', sans-serif; color: #465f53; }
+.track { display: block; background: #b9c6b9; height: 4px; margin-bottom: 8px; }
+.track i { display: block; height: 100%; background: #d35931; }
+.sequence .active { color: #8d3619; }
+.result { background: #153d36; color: #fcf7e4; margin: 22px 32px 0; padding: 24px 30px 25px; }
+.resultLabel { font-size: 23px; gap: 13px; }
+.resultLabel i { width: 11px; height: 11px; background: #ff9e60; }
+.amount { font: 700 90px/1.06 'Roboto Condensed', sans-serif; letter-spacing: -3px; margin: 8px 0; }
+.amount small { font-size: 39px; letter-spacing: -1px; color: #c8dbb9; }
+.formula { color: #e2e8d7; font-size: 23px; }
+.prices { margin: 23px 40px 0; }
+.prices div { flex: 1; }
+.prices div + div { border-left: 1px solid #a7b5a8; padding-left: 30px; }
+.prices label { display: block; font-size: 21px; color: #486050; }
+.prices b { font: 700 37px 'Roboto Condensed', sans-serif; }
+.prices small { font-size: 21px; }
+footer { justify-content: space-between; margin: auto 40px 25px; padding-top: 13px; border-top: 1px solid #95a698; color: #42574b; font-size: 18px; }

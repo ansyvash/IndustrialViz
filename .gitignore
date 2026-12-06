@@ -1,0 +1,9 @@
+node_modules/
+renders/
+dist/
+build/
+.env
+.env.*
+*.log
+*.blend1
+.DS_Store

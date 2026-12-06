@@ -1,0 +1,9 @@
+{
+  "truckVolume": 30,
+  "mismatchPercent": 10,
+  "invoicedPrice": 3800,
+  "actualGradePrice": 3200,
+  "monthlyVolume": 600,
+  "cameraAngle": 32,
+  "truckCabModel": ""
+}
