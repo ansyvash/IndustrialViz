@@ -6,6 +6,20 @@ The first scenario is small enough to read end to end. Start with the [HORS walk
 
 Use Node.js 22 or 24 and npm. From the repository root, run `npm ci`, then `npm test`. Run `npm start` to preview a change. The [README](README.md) covers rendering and Blender import.
 
+## Check who will be credited for a commit
+
+Run `git var GIT_AUTHOR_IDENT` in your clone before your first commit. GitHub uses the email in the angle brackets to link the commit to your profile. Signing in to push establishes who can write to the repository. Git records the author separately.
+
+If the address is missing or incorrect, copy your GitHub-provided noreply address from [GitHub email settings](https://github.com/settings/emails). In the commands below, replace both placeholders with your own values.
+
+```sh
+git config --local user.name "Your display name"
+git config --local user.email "Your GitHub noreply address"
+git var GIT_AUTHOR_IDENT
+```
+
+These settings apply to future commits in this clone. After pushing, open the commit on GitHub and check that the author links to your profile.
+
 ## Where a change belongs
 
 - Put a reusable machine in `src/machines/`. Return its Three.js group and the controls another scene needs.
